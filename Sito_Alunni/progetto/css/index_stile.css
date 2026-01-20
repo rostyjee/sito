@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Roboto', sans-serif;
+  background-color: #0e1116;
+  color: #fff;
+}
+
+#pagewidth {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c2230;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#header-left, #header-center, #header-right {
+  flex: 1;
+  text-align: center;
+}
+
+#header-center h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+#header-center h5 {
+  margin: 5px 0 0;
+  font-style: italic;
+  color: #ccc;
+}
+
+/* TOP NAV */
+nav#navtop {
+  margin-top: 20px;
+  background: #1b1f2a;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+ul.menutop {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 20px;
+}
+
+ul.menutop li a img {
+  width: 24px;
+}
+
+/* Соцсети */
+ul.social-media {
+  display: flex;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+ul.social-media li {
+  display: flex;
+}
+
+ul.social-media img {
+  width: 28px;
+  height: 28px;
+  filter: invert(1);
+  transition: transform 0.2s;
+}
+
+ul.social-media img:hover {
+  transform: scale(1.1);
+}
+
+/* SIDE MENU */
+#navleft {
+  float: left;
+  width: 200px;
+  background-color: #141922;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+#navleft ul {
+  list-style: none;
+  padding: 0;
+}
+
+#navleft li {
+  padding: 10px;
+}
+
+#navleft a {
+  color: #4eaaff;
+  text-decoration: none;
+}
+
+#navleft a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+#midst {
+  margin-left: 220px;
+  padding: 20px;
+  background-color: #101520;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+article.cornice {
+  background-color: #1c2535;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+h2, h3, h4, h5, h6 {
+  margin: 10px 0;
+}
+
+a {
+  color: #4eaaff;
+}
+
+table.TableLeft {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table.TableLeft th,
+table.TableLeft td {
+  border: 1px solid #444;
+  padding: 10px;
+  text-align: left;
+}
+
+table.TableLeft caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+.centerside {
+     width: 45%;
+}
+.Logo {
+      width: 15%;
+}
+.Powerpoint {
+    text-decoration: none;
+}
+
+.english {
+  width: 100%;
+  text-align: center;
+}
+
+.classe4 {
+  font-style: inherit;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: cadetblue;
+}
+
+.classe3 {
+  font-style: inherit;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: cadetblue;
+}
+
+.titolo {
+  font: small-caps;
+}
